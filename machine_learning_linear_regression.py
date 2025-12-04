@@ -21,7 +21,7 @@ print(df['Price_in_taka'].dtype)
 df['Price_in_taka'] = df['Price_in_taka'].replace({"৳":"",",":""},regex=True).astype(int) # astype(int)is modify the data object into integer, regex=True is set for string replacements
 print(df['Price_in_taka'])
 print(df['Price_in_taka'].dtype)
-
+print("sugan")
 x = df[['Bedrooms', 'Bathrooms']]
 y = df['Price_in_taka']
 # print("--------------")
